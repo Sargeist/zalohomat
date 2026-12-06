@@ -9,9 +9,9 @@ Since 2022 Slovakia has a deposit system for PET bottles and cans (*zálohový s
 🗣️ Interface in Slovak and Russian.
 
 <p align="center">
-  <img src="screenshots/home.png" width="270" alt="Home screen: nearest working machine and map">
-  <img src="screenshots/detail.png" width="270" alt="Machine detail card">
-  <img src="screenshots/report.png" width="270" alt="Report sheet">
+  <img src="screenshots/home.jpg" width="270" alt="Home screen: nearest working machine and map">
+  <img src="screenshots/detail.jpg" width="270" alt="Machine detail card">
+  <img src="screenshots/report.jpg" width="270" alt="Report sheet">
 </p>
 
 ---
@@ -49,22 +49,22 @@ Since 2022 Slovakia has a deposit system for PET bottles and cans (*zálohový s
 
 ## Screens
 
-> Screenshots are taken from the live app on a phone-sized viewport (390 × 844).
+> Screenshots of the live app in Bratislava on a phone-sized viewport (390 × 844).
 
 | Home | Map and filters | List and search |
 |:---:|:---:|:---:|
-| <img src="screenshots/home.png" width="250"> | <img src="screenshots/filters.png" width="250"> | <img src="screenshots/list.png" width="250"> |
+| <img src="screenshots/home.jpg" width="250"> | <img src="screenshots/filters.jpg" width="250"> | <img src="screenshots/list.jpg" width="250"> |
 | Nearest working machine, mini-map, nearby list | Filter by chain and return type | Search the whole database |
 
 | Machine card | Report | How we know |
 |:---:|:---:|:---:|
-| <img src="screenshots/detail.png" width="250"> | <img src="screenshots/report.png" width="250"> | <img src="screenshots/legend.png" width="250"> |
-| Hours, accepted packaging, 24 h timeline, feed | State, reasons, geo-check | Legend: confirmed vs presumed |
+| <img src="screenshots/detail.jpg" width="250"> | <img src="screenshots/report.jpg" width="250"> | <img src="screenshots/legend.jpg" width="250"> |
+| Hours, accepted packaging, 24 h timeline, feed | State and quick reasons; sending needs a location check | Legend: confirmed vs presumed |
 
-| City picker | Info |
-|:---:|:---:|
-| <img src="screenshots/city.png" width="250"> | <img src="screenshots/info.png" width="250"> |
-| Choose a city when location is off | Data sources, privacy, licences |
+| City picker | Info | Russian interface |
+|:---:|:---:|:---:|
+| <img src="screenshots/city.jpg" width="250"> | <img src="screenshots/info.jpg" width="250"> | <img src="screenshots/home-ru.jpg" width="250"> |
+| Choose a city when location is off | Data sources, privacy, licences | One tap switches SK ⇄ RU |
 
 ## How the status works
 
