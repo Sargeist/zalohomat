@@ -114,7 +114,7 @@ How it plays out (`src/lib/liveness.ts`):
 | Part | Technology |
 |---|---|
 | Frontend | Next.js 15 (App Router), React 19, TypeScript |
-| Map | Leaflet with CARTO dark tiles |
+| Map | Leaflet with OpenStreetMap tiles, darkened in CSS |
 | Backend | Next.js route handlers on Vercel |
 | Database | Supabase: Postgres + PostGIS, RLS, anonymous auth |
 | Validation | Zod |
@@ -206,5 +206,5 @@ The app is deployed on **Vercel**: import the repo, add the environment variable
 
 ## License and attribution
 
-Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL) · map tiles © [CARTO](https://carto.com/attributions).
+Map data and tiles © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).
 Chain names and logos belong to their respective owners and are used only to identify shops.
