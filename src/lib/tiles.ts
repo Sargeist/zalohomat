@@ -30,9 +30,8 @@ export function mapThumb(lat: number, lng: number, zoom = 17, grid = 2): Thumb {
   const tiles: ThumbTile[] = [];
   for (let dy = -half; dy < grid - half; dy++) {
     for (let dx = -half; dx < grid - half; dx++) {
-      const sub = 'abcd'[Math.abs((tx + dx + ty + dy) % 4)];
       tiles.push({
-        url: `https://${sub}.basemaps.cartocdn.com/dark_nolabels/${zoom}/${tx + dx}/${ty + dy}.png`,
+        url: `https://tile.openstreetmap.org/${zoom}/${tx + dx}/${ty + dy}.png`,
         left: (dx + half) * TILE,
         top: (dy + half) * TILE,
       });

@@ -54,6 +54,7 @@ export function MachinePhoto({
               src={tile.url}
               alt=""
               loading="lazy"
+              className="osm-dark"
               style={{ position: 'absolute', left: tile.left, top: tile.top, width: 256, height: 256 }}
             />
           ))}

@@ -61,6 +61,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   border:1px solid var(--stroke);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;
   display:flex;gap:8px;align-items:center}
 .maplbl i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.leaflet-tile-pane,.osm-dark{filter:invert(1) hue-rotate(180deg) grayscale(.85) brightness(.72) contrast(1.15)}
 .leaflet-control-attribution{background:rgba(0,0,0,.5)!important;color:#5C656E!important;font-size:9px!important}
 .leaflet-control-attribution a{color:#7d868f!important}
 
@@ -144,7 +145,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   background:var(--card);border:1px solid var(--stroke);border-radius:var(--r2);font-weight:600}
 .acts{display:flex;gap:10px;margin-bottom:14px}
 .btn{height:52px;border-radius:17px;font-size:15px;font-weight:600;display:inline-flex;align-items:center;
-  justify-content:center;gap:8px;transition:.15s;flex:1}
+  justify-content:center;gap:8px;transition:.15s;flex:1;color:var(--txt);text-decoration:none}
 .btn.pri{background:var(--acc);color:#fff}
 .btn.pri:hover{background:#4189FF}
 .btn.pri:disabled{opacity:.4;cursor:not-allowed}

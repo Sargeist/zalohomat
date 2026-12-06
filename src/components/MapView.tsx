@@ -57,10 +57,10 @@ export default function MapView({
     map.current = m;
     canvas.current = L.canvas({ padding: 0.3 });
 
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-      maxZoom: 20,
-      subdomains: 'abcd',
-      attribution: '&copy; OSM &copy; CARTO',
+    // CARTO basemaps now require an API key; OSM tiles are darkened in CSS (.leaflet-tile-pane).
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a>',
       updateWhenZooming: false,
       keepBuffer: 1,
     }).addTo(m);
